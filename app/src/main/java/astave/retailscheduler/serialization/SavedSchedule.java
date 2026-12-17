@@ -1,7 +1,7 @@
 package astave.retailscheduler.serialization;
 
-import com.stave.scheduler.model.ScheduleConfig;
-import com.stave.scheduler.model.ScheduleResult;
+import astave.retailscheduler.scheduler.model.ScheduleConfig;
+import astave.retailscheduler.scheduler.model.ScheduleResult;
 
 public record SavedSchedule(
         ScheduleConfig config,

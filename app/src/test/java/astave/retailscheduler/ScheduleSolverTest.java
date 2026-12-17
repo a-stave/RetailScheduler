@@ -1,11 +1,11 @@
 package astave.retailscheduler;
 
 import com.google.ortools.Loader;
-import com.stave.scheduler.model.*;
-import com.stave.scheduler.solver.ScheduleSolver;
+import astave.retailscheduler.scheduler.model.*;
+import astave.retailscheduler.scheduler.solver.ScheduleSolver;
 
-import com.stave.serialization.SavedSchedule;
-import com.stave.serialization.ScheduleJson;
+import astave.retailscheduler.serialization.SavedSchedule;
+import astave.retailscheduler.serialization.ScheduleJson;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 

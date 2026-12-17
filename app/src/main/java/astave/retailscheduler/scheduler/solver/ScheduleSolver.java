@@ -6,12 +6,12 @@ import com.google.ortools.sat.IntVar;
 import com.google.ortools.sat.LinearArgument;
 import com.google.ortools.sat.LinearExpr;
 
-import com.stave.scheduler.model.CoverageResult;
-import com.stave.scheduler.model.CoverageRule;
-import com.stave.scheduler.model.Day;
-import com.stave.scheduler.model.ScheduleConfig;
-import com.stave.scheduler.model.ScheduleResult;
-import com.stave.scheduler.model.Shift;
+import astave.retailscheduler.scheduler.model.CoverageResult;
+import astave.retailscheduler.scheduler.model.CoverageRule;
+import astave.retailscheduler.scheduler.model.Day;
+import astave.retailscheduler.scheduler.model.ScheduleConfig;
+import astave.retailscheduler.scheduler.model.ScheduleResult;
+import astave.retailscheduler.scheduler.model.Shift;
 
 import java.util.ArrayList;
 import java.util.Comparator;

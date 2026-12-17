@@ -3,8 +3,8 @@ package astave.retailscheduler.serialization;
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.datatype.jsr310.JavaTimeModule;
-import com.stave.scheduler.model.ScheduleConfig;
-import com.stave.scheduler.model.ScheduleResult;
+import astave.retailscheduler.scheduler.model.ScheduleConfig;
+import astave.retailscheduler.scheduler.model.ScheduleResult;
 
 public final class ScheduleJson {
 

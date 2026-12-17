@@ -1,8 +1,8 @@
 package astave.retailscheduler.scheduler.solver;
 
-import com.stave.scheduler.model.Availability;
-import com.stave.scheduler.model.Employee;
-import com.stave.scheduler.model.ScheduleConfig;
+import astave.retailscheduler.scheduler.model.Availability;
+import astave.retailscheduler.scheduler.model.Employee;
+import astave.retailscheduler.scheduler.model.ScheduleConfig;
 
 import java.util.ArrayList;
 import java.util.List;

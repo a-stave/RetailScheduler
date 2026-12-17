@@ -1,13 +1,13 @@
 package astave.retailscheduler;
 
 import com.google.ortools.Loader;
-import com.stave.scheduler.model.Availability;
-import com.stave.scheduler.model.CoverageRule;
-import com.stave.scheduler.model.Day;
-import com.stave.scheduler.model.Employee;
-import com.stave.scheduler.model.ScheduleConfig;
-import com.stave.scheduler.model.ScheduleResult;
-import com.stave.scheduler.solver.ScheduleSolver;
+import astave.retailscheduler.scheduler.model.Availability;
+import astave.retailscheduler.scheduler.model.CoverageRule;
+import astave.retailscheduler.scheduler.model.Day;
+import astave.retailscheduler.scheduler.model.Employee;
+import astave.retailscheduler.scheduler.model.ScheduleConfig;
+import astave.retailscheduler.scheduler.model.ScheduleResult;
+import astave.retailscheduler.scheduler.solver.ScheduleSolver;
 
 import java.time.LocalTime;
 import java.util.List;
